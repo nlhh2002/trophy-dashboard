@@ -3,13 +3,25 @@
     {
       "tag": "#G9P22JRVR",
       "name": "Nguyên Kho Đạn",
-      "trophies": 5165,
+      "trophies": 5023,
       "bestTrophies": 6292,
       "townHallLevel": 19,
       "expLevel": 250,
       "league": "Unranked",
       "clan": "HELLO VIET NAM",
-      "fetchedAt": "2026-12-25T11:50:52.465Z",
+      "fetchedAt": "2026-12-25T21:39:58.571Z",
+      "status": "ok"
+    },
+    {
+      "tag": "#L2V82V90P",
+      "name": "☆HPH❤ThànhXL52✅",
+      "trophies": 1199,
+      "bestTrophies": 5263,
+      "townHallLevel": 19,
+      "expLevel": 259,
+      "league": "Unranked",
+      "clan": "☆Hắc Phong Hội☆",
+      "fetchedAt": "2026-12-25T21:39:57.457Z",
       "status": "ok"
     },
     {
@@ -21,31 +33,31 @@
       "expLevel": 280,
       "league": "Unranked",
       "clan": "☆Hắc Phong Hội☆",
-      "fetchedAt": "2026-12-25T11:50:51.912Z",
+      "fetchedAt": "2026-12-25T21:39:58.020Z",
       "status": "ok"
     },
     {
-      "tag": "#L2V82V90P",
-      "name": "☆HPH❤ThànhXL52✅",
-      "trophies": 739,
-      "bestTrophies": 5263,
+      "tag": "#2JJQV8C29",
+      "name": "DiNo",
+      "trophies": 571,
+      "bestTrophies": 6048,
       "townHallLevel": 19,
-      "expLevel": 259,
+      "expLevel": 272,
       "league": "Unranked",
-      "clan": "☆Hắc Phong Hội☆",
-      "fetchedAt": "2026-12-25T11:50:51.330Z",
+      "clan": "ae xạo ke",
+      "fetchedAt": "2026-12-25T21:39:55.773Z",
       "status": "ok"
     },
     {
       "tag": "#2U9V2QY98",
       "name": "VNL ThiMap✨",
-      "trophies": 544,
+      "trophies": 571,
       "bestTrophies": 6401,
       "townHallLevel": 19,
       "expLevel": 279,
       "league": "Unranked",
       "clan": "♡BỞI VÌ ĐAM MÊ♡",
-      "fetchedAt": "2026-12-25T11:50:53.035Z",
+      "fetchedAt": "2026-12-25T21:39:59.113Z",
       "status": "ok"
     },
     {
@@ -57,31 +69,19 @@
       "expLevel": 276,
       "league": "Unranked",
       "clan": "Nhà Có Cô E Gái",
-      "fetchedAt": "2026-12-25T11:50:48.978Z",
-      "status": "ok"
-    },
-    {
-      "tag": "#2JJQV8C29",
-      "name": "DiNo",
-      "trophies": 202,
-      "bestTrophies": 6048,
-      "townHallLevel": 19,
-      "expLevel": 272,
-      "league": "Unranked",
-      "clan": "☆Hắc Phong Hội☆",
-      "fetchedAt": "2026-12-25T11:50:49.579Z",
+      "fetchedAt": "2026-12-25T21:39:55.189Z",
       "status": "ok"
     },
     {
       "tag": "#GR8GJJ2U8",
       "name": "☆HPH☆ Đức Xe ôm",
-      "trophies": 46,
+      "trophies": 258,
       "bestTrophies": 5607,
       "townHallLevel": 19,
       "expLevel": 234,
       "league": "Unranked",
       "clan": "200moons",
-      "fetchedAt": "2026-12-25T11:50:50.167Z",
+      "fetchedAt": "2026-12-25T21:39:56.343Z",
       "status": "ok"
     },
     {
@@ -93,13 +93,13 @@
       "expLevel": 272,
       "league": "Unranked",
       "clan": "☆Hắc Phong Hội☆",
-      "fetchedAt": "2026-12-25T11:50:50.750Z",
+      "fetchedAt": "2026-12-25T21:39:56.908Z",
       "status": "ok"
     }
   ],
   "configuredCount": 8,
-  "lastUpdated": "2026-12-25T11:50:53.436Z",
-  "lastAttempt": "2026-12-25T11:50:48.696Z",
+  "lastUpdated": "2026-12-25T21:39:59.514Z",
+  "lastAttempt": "2026-12-25T21:39:54.924Z",
   "schedule": "11:55 và 23:55 mỗi ngày (giờ Việt Nam)",
   "error": null
 }
