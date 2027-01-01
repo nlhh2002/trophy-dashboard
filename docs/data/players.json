@@ -3,25 +3,25 @@
     {
       "tag": "#G9P22JRVR",
       "name": "Nguyên Kho Đạn",
-      "trophies": 4934,
+      "trophies": 4865,
       "bestTrophies": 6292,
       "townHallLevel": 19,
       "expLevel": 250,
       "league": "Unranked",
       "clan": "HELLO VIET NAM",
-      "fetchedAt": "2027-01-01T13:15:37.238Z",
+      "fetchedAt": "2027-01-01T22:28:34.033Z",
       "status": "ok"
     },
     {
       "tag": "#999PVVU2Y",
       "name": "\"S1kurumi1S\"",
-      "trophies": 4190,
+      "trophies": 4164,
       "bestTrophies": 6119,
       "townHallLevel": 19,
       "expLevel": 276,
       "league": "Unranked",
       "clan": "Nhà Có Cô E Gái",
-      "fetchedAt": "2027-01-01T13:15:34.050Z",
+      "fetchedAt": "2027-01-01T22:28:30.956Z",
       "status": "ok"
     },
     {
@@ -33,7 +33,7 @@
       "expLevel": 279,
       "league": "Unranked",
       "clan": "♡BỞI VÌ ĐAM MÊ♡",
-      "fetchedAt": "2027-01-01T13:15:37.762Z",
+      "fetchedAt": "2027-01-01T22:28:34.537Z",
       "status": "ok"
     },
     {
@@ -44,8 +44,8 @@
       "townHallLevel": 19,
       "expLevel": 272,
       "league": "Unranked",
-      "clan": "☆Hắc Phong Hội☆",
-      "fetchedAt": "2027-01-01T13:15:34.562Z",
+      "clan": "2 hi",
+      "fetchedAt": "2027-01-01T22:28:31.476Z",
       "status": "ok"
     },
     {
@@ -57,19 +57,19 @@
       "expLevel": 281,
       "league": "Unranked",
       "clan": "☆Hắc Phong Hội☆",
-      "fetchedAt": "2027-01-01T13:15:36.719Z",
+      "fetchedAt": "2027-01-01T22:28:33.524Z",
       "status": "ok"
     },
     {
       "tag": "#8V8LQJPLV",
       "name": "⭐️Chí⭐️Tình⭐️",
-      "trophies": 859,
+      "trophies": 885,
       "bestTrophies": 6125,
       "townHallLevel": 19,
       "expLevel": 272,
       "league": "Unranked",
       "clan": "☆Hắc Phong Hội☆",
-      "fetchedAt": "2027-01-01T13:15:35.693Z",
+      "fetchedAt": "2027-01-01T22:28:32.504Z",
       "status": "ok"
     },
     {
@@ -81,25 +81,25 @@
       "expLevel": 259,
       "league": "Unranked",
       "clan": "☆Hắc Phong Hội☆",
-      "fetchedAt": "2027-01-01T13:15:36.204Z",
+      "fetchedAt": "2027-01-01T22:28:33.014Z",
       "status": "ok"
     },
     {
       "tag": "#GR8GJJ2U8",
       "name": "☆HPH☆ Đức Xe ôm",
-      "trophies": 248,
+      "trophies": 302,
       "bestTrophies": 5607,
       "townHallLevel": 19,
       "expLevel": 234,
       "league": "Unranked",
-      "clan": "REQ AND GO",
-      "fetchedAt": "2027-01-01T13:15:35.163Z",
+      "clan": null,
+      "fetchedAt": "2027-01-01T22:28:31.996Z",
       "status": "ok"
     }
   ],
   "configuredCount": 8,
-  "lastUpdated": "2027-01-01T13:15:38.161Z",
-  "lastAttempt": "2027-01-01T13:15:33.759Z",
+  "lastUpdated": "2027-01-01T22:28:34.938Z",
+  "lastAttempt": "2027-01-01T22:28:30.730Z",
   "schedule": "11:55 và 23:55 mỗi ngày (giờ Việt Nam)",
   "error": null
 }
